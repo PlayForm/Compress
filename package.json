@@ -1,8 +1,8 @@
 {
 	"name": "astro-compress",
-	"version": "2.4.3",
+	"version": "2.4.4",
 	"private": false,
-	"description": "Compress 🗜️",
+	"description": "Compress 🗜️ — CSS, HTML, Image, JavaScript, SVG and JSON for Astro",
 	"keywords": [
 		"astro",
 		"astro-component",
@@ -41,24 +41,24 @@
 		"prepublishOnly": "Build 'Source/**/*.ts' --ESBuild Configuration/ESBuild.ts"
 	},
 	"dependencies": {
-		"@playform/pipe": "0.1.6",
+		"@playform/pipe": "0.1.7",
 		"@types/csso": "5.0.5",
 		"@types/html-minifier-terser": "7.0.2",
 		"astro": "*",
-		"commander": "15.0.0",
+		"commander": "15.1.0",
 		"csso": "5.0.5",
-		"deepmerge-ts": "7.1.5",
+		"deepmerge-ts": "8.0.2",
 		"fast-glob": "3.3.3",
 		"html-minifier-terser": "7.2.0",
 		"kleur": "4.1.5",
 		"lightningcss": "1.33.0",
-		"sharp": "0.35.3",
-		"svgo": "4.0.2",
-		"terser": "5.49.2"
+		"sharp": "0.35.6",
+		"svgo": "4.1.0",
+		"terser": "5.51.4"
 	},
 	"devDependencies": {
-		"@playform/build": "0.3.4",
-		"browserslist": "4.28.7",
+		"@playform/build": "0.3.6",
+		"browserslist": "4.29.6",
 		"lightningcss": "1.33.0"
 	},
 	"publishConfig": {

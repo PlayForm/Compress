@@ -7,8 +7,8 @@ import type Interface from "../Interface/Integration.js";
 export declare let System: string;
 export declare const Default: {
     Action: {
-        Accomplished: ({ Input, Before, After }: import("@playform/pipe/Target/Interface/File.js").default) => Promise<string>;
-        Changed: (Plan: import("@playform/pipe/Target/Interface/Plan.js").default) => Promise<any>;
+        Accomplished: ({ Input, Output }: import("@playform/pipe/Target/Interface/File.js").default) => Promise<string>;
+        Changed: (Plan: import("@playform/pipe/Target/Interface/Plan.js").default) => Promise<import("@playform/pipe/Target/Interface/Plan.js").default>;
         Failed: ({ Input }: import("@playform/pipe/Target/Interface/File.js").default) => Promise<string>;
         Fulfilled: ({ File }: import("@playform/pipe/Target/Interface/Plan.js").default) => Promise<string | false>;
         Passed: ({ Before, Buffer }: import("@playform/pipe/Target/Interface/File.js").default) => Promise<boolean>;
@@ -97,10 +97,7 @@ export declare const Merge: <Ts extends ReadonlyArray<unknown>>(...objects: Ts) 
     DeepMergeMapsURI: "DeepMergeMapsDefaultURI";
     DeepMergeOthersURI: "DeepMergeLeafURI";
     DeepMergeFilterValuesURI: "DeepMergeFilterValuesDefaultURI";
-}>, Readonly<{
-    key: PropertyKey;
-    parents: ReadonlyArray<Readonly<Record<PropertyKey, unknown>>>;
-}>>;
+}>, import("deepmerge-ts").DeepMergeBuiltInMetaData>;
 export declare let _Action: Action;
 declare const _default: Interface;
 export default _default;

@@ -2,7 +2,7 @@
 
 ## Overview
 
-Both `@playform/compress` and `@playform/pipe` intentionally keep `astro` in
+Both `astro-compress` and `@playform/pipe` intentionally keep `astro` in
 `dependencies` with a wildcard version (`"*"`) rather than in
 `peerDependencies`. This decision was reached after real-world breakage
 demonstrated that `peerDependencies` creates more problems than it solves for

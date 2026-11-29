@@ -9,8 +9,5 @@ declare const _default: <Ts extends ReadonlyArray<unknown>>(...objects: Ts) => i
     DeepMergeMapsURI: "DeepMergeMapsDefaultURI";
     DeepMergeOthersURI: "DeepMergeLeafURI";
     DeepMergeFilterValuesURI: "DeepMergeFilterValuesDefaultURI";
-}>, Readonly<{
-    key: PropertyKey;
-    parents: ReadonlyArray<Readonly<Record<PropertyKey, unknown>>>;
-}>>;
+}>, import("deepmerge-ts").DeepMergeBuiltInMetaData>;
 export default _default;

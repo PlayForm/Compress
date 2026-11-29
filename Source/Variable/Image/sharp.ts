@@ -32,6 +32,7 @@ export default {
 		lossless: true,
 	},
 	heif: {
+		compression: "av1",
 		effort: 9.0,
 		lossless: true,
 	},

@@ -1,1 +1,1 @@
-var e={and_chr:9830400,and_ff:9961472,android:9830400,chrome:7143424,edge:9699328,firefox:9175040,ios_saf:1180928,op_mob:5242880,opera:8323072,safari:1704704,samsung:1900544};var r={minify:!0,sourceMap:!1,unusedSymbols:[],targets:e};export{r as default};
+var e={and_chr:10223616,and_ff:10354688,android:10223616,chrome:7143424,edge:9961472,firefox:10027008,ios_saf:1180928,op_mob:5242880,opera:8781824,safari:1705472,samsung:1900544};var r={minify:!0,sourceMap:!1,unusedSymbols:[],targets:e};export{r as default};

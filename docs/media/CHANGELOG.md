@@ -1,5 +1,11 @@
 ## 0.2.6
 
+### Fix
+
+- Added `compression: "av1"` to the default `heif` output options. `sharp`
+  0.35.6 made `HeifOptions.compression` required; `av1` is the value `sharp`
+  already defaulted to, so the encoded output is unchanged.
+
 ### Change
 
 - Updated dependencies to latest versions:

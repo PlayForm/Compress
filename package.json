@@ -41,7 +41,7 @@
 		"prepublishOnly": "Build 'Source/**/*.ts' --ESBuild Configuration/ESBuild.ts"
 	},
 	"dependencies": {
-		"@playform/pipe": "0.1.6",
+		"@playform/pipe": "0.1.7",
 		"@types/csso": "5.0.5",
 		"@types/html-minifier-terser": "7.0.2",
 		"astro": "*",
@@ -57,7 +57,7 @@
 		"terser": "5.51.4"
 	},
 	"devDependencies": {
-		"@playform/build": "0.3.5",
+		"@playform/build": "0.3.6",
 		"browserslist": "4.29.6",
 		"lightningcss": "1.33.0"
 	},

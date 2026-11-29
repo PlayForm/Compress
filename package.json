@@ -45,7 +45,7 @@
 		"@types/csso": "5.0.5",
 		"@types/html-minifier-terser": "7.0.2",
 		"astro": "*",
-		"commander": "15.0.0",
+		"commander": "15.1.0",
 		"csso": "5.0.5",
 		"deepmerge-ts": "8.0.2",
 		"fast-glob": "3.3.3",
@@ -54,11 +54,11 @@
 		"lightningcss": "1.33.0",
 		"sharp": "0.35.5",
 		"svgo": "4.1.0",
-		"terser": "5.51.2"
+		"terser": "5.51.4"
 	},
 	"devDependencies": {
 		"@playform/build": "0.3.5",
-		"browserslist": "4.29.5",
+		"browserslist": "4.29.6",
 		"lightningcss": "1.33.0"
 	},
 	"publishConfig": {

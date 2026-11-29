@@ -1,3 +1,25 @@
+## 0.2.6
+
+### Change
+
+- Updated dependencies to latest versions:
+    - `commander` (15.0.0 → 15.1.0)
+    - `deepmerge-ts` (7.1.5 → 8.0.2)
+    - `sharp` (0.35.3 → 0.35.6)
+    - `svgo` (4.0.2 → 4.1.0)
+    - `terser` (5.49.2 → 5.51.4)
+    - `@playform/build` (0.3.4 → 0.3.5)
+    - `browserslist` (4.28.7 → 4.29.6)
+- Regenerated the `lightningcss` `targets` from the updated `browserslist`
+  data. The `and_chr`, `android`, `edge`, `firefox`, `opera`, `safari` and
+  `samsung` baselines moved to their current versions; `chrome`, `ios_saf`
+  and `op_mob` are unchanged.
+- Regenerated the type declarations in `Target/`. `Merge` and `Integration`
+  now type their metadata through `deepmerge-ts` 8's `DeepMergeHKT` and
+  `DeepMergeBuiltInMetaData` instead of a hand-written `{ key, parents }`
+  shape, so the merge types track `deepmerge-ts` itself.
+- Bumped package version from 0.2.5 to 0.2.6
+
 ## 0.2.5
 
 ### Fix

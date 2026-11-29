@@ -2,8 +2,8 @@
 
 # [Compress] 🗜️
 
-This **[`Astro integration`][astro-integration]** brings compression utilities
-to your Astro project.
+This **[`Astro integration`][astro-integration]** brings CSS, HTML, image,
+JavaScript, SVG and JSON compression to your Astro project.
 
 [`CSS (csso)`][csso] 🎁
 

@@ -1,8 +1,8 @@
 {
 	"name": "@playform/compress",
-	"version": "0.2.5",
+	"version": "0.2.6",
 	"private": false,
-	"description": "Compress 🗜️",
+	"description": "Compress 🗜️ — CSS, HTML, Image, JavaScript, SVG and JSON for Astro",
 	"keywords": [
 		"astro",
 		"astro-component",

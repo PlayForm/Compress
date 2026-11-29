@@ -3,25 +3,10 @@
  *
  */
 declare const _default: {
-    Action: {
-        Accomplished: ({ Input, Output }: import("@playform/pipe/Target/Interface/File.js").default) => Promise<string>;
-        Changed: (Plan: import("@playform/pipe/Target/Interface/Plan.js").default) => Promise<import("@playform/pipe/Target/Interface/Plan.js").default>;
-        Failed: ({ Input }: import("@playform/pipe/Target/Interface/File.js").default) => Promise<string>;
-        Fulfilled: ({ File }: import("@playform/pipe/Target/Interface/Plan.js").default) => Promise<string | false>;
-        Passed: ({ Before, Buffer }: import("@playform/pipe/Target/Interface/File.js").default) => Promise<boolean>;
-        Read: ({ Input }: import("@playform/pipe/Target/Interface/File.js").default) => Promise<string>;
-        Wrote: ({ Buffer }: import("@playform/pipe/Target/Interface/File.js").default) => Promise<import("@playform/pipe/Target/Type/Buffer.js").Type>;
-    };
     CSS: {
         csso: false;
         lightningcss: import("../Interface/CSS/lightningcss.js").default;
     };
-    Cache: {
-        Search: string;
-        Folder: string;
-    };
-    Exclude: false;
-    File: string;
     HTML: {
         "html-minifier-terser": {
             caseSensitive: true;
@@ -55,7 +40,6 @@ declare const _default: {
     Image: {
         sharp: import("../Interface/Image/sharp.js").default;
     };
-    JSON: true;
     JavaScript: {
         terser: {
             ecma: 5;
@@ -71,10 +55,6 @@ declare const _default: {
             };
         };
     };
-    Logger: 2;
-    Map: import("../Interface/Map.js").default;
-    Parser: import("../Interface/Parser.js").default;
-    Path: string;
     SVG: {
         svgo: {
             multipass: true;
@@ -85,5 +65,25 @@ declare const _default: {
             plugins: "preset-default"[];
         };
     };
+    JSON: true;
+    Map: import("../Interface/Map.js").default;
+    Parser: import("../Interface/Parser.js").default;
+    Path: string;
+    Cache: {
+        Search: string;
+        Folder: string;
+    };
+    Logger: 2;
+    Action: {
+        Failed: ({ Input }: import("@playform/pipe/Target/Interface/File.js").default) => Promise<string>;
+        Passed: ({ Before, Buffer }: import("@playform/pipe/Target/Interface/File.js").default) => Promise<boolean>;
+        Accomplished: ({ Input, Output }: import("@playform/pipe/Target/Interface/File.js").default) => Promise<string>;
+        Changed: (Plan: import("@playform/pipe/Target/Interface/Plan.js").default) => Promise<import("@playform/pipe/Target/Interface/Plan.js").default>;
+        Read: ({ Input }: import("@playform/pipe/Target/Interface/File.js").default) => Promise<string>;
+        Wrote: ({ Buffer }: import("@playform/pipe/Target/Interface/File.js").default) => Promise<import("@playform/pipe/Target/Type/Buffer.js").Type>;
+        Fulfilled: ({ File }: import("@playform/pipe/Target/Interface/Plan.js").default) => Promise<string | false>;
+    };
+    File: string;
+    Exclude: false;
 };
 export default _default;

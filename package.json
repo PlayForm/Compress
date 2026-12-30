@@ -49,7 +49,7 @@
 		"csso": "5.0.5",
 		"deepmerge-ts": "9.0.0",
 		"fast-glob": "3.3.3",
-		"html-minifier-terser": "7.2.0",
+		"html-minifier-terser": "8.0.0",
 		"kleur": "4.1.5",
 		"lightningcss": "1.33.0",
 		"sharp": "0.35.6",
